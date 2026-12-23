@@ -5,7 +5,7 @@ import glob, io, json, os, sys
 from PIL import Image, ImageCms, ImageOps
 
 src, slug = sys.argv[1:3]
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), slug)
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos", slug)
 os.makedirs(out, exist_ok=True)
 names = sorted((f for f in os.listdir(src) if f.lower().endswith((".jpg", ".jpeg", ".png"))), key=lambda f: (not f.startswith("01"), f.lower()))[:20]
 rows = []

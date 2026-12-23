@@ -1,5 +1,9 @@
-# ICONIC matches
+# ICONIC FC
 
-Match reports and photography for ICONIC. Photographs belong to the credited photographers and may not be reused without permission.
+The ICONIC Football Collective site. Photographs belong to the credited photographers and may not be reused without permission.
 
-To add a match: run `photos.py` on the originals, add `matches/<slug>.json` in the shape of the existing one, then run `build.py`. The LED board is drawn from `home`, `score`, `away` and `goals` (each goal is minute, "Scorer, how", running score).
+`node build.js` builds every page from `src/` and `matches/`. Do not edit the built pages (`index.html`, `moments/`, `collective/` and so on) by hand.
+
+To add a match: run `python3 photos.py <folder of originals> <slug>` (writes to `photos/<slug>/`), add `matches/<slug>.json` in the shape of the existing one, then run `node build.js`. The newest match takes over the homepage board and first film strip. `goals` is a list of minute, "Scorer, how", running score.
+
+`assets/squarespace.js` draws the same site at the iconicmagazine.net addresses when Squarespace loads it.
